@@ -1,12 +1,10 @@
 # Provider Contract Analyzer
 
-A healthcare AI tool that extracts key terms from provider contracts and flags compliance issues — built on a custom RAG pipeline, not a black-box AI wrapper.
+A healthcare AI tool that extracts key terms from provider contracts and flags compliance issues built on a custom RAG pipeline, not a black-box AI wrapper.
 
 ## The Problem
 
 Provider contracts between insurance companies and healthcare providers are hundreds of pages long. Critical terms like timely filing limits, termination notice periods, and reimbursement rates are buried in dense legal language. When these terms are loaded incorrectly into internal systems, it leads to claim rejections, provider disputes, and compliance risk.
-
-A single Tax ID can have multiple contract IDs, each with different timely filing limits. Without a fast way to query contract terms, analysts spend hours manually reading through documents — and mismatches still slip through.
 
 ## What This Tool Does
 
